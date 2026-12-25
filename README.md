@@ -28,19 +28,19 @@ Built with **C# (Windows Forms)** and **Microsoft SQL Server**.
 
 | Login | Dashboard |
 |---|---|
-| ![Login](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) |
+| ![Login](login.png) | ![Dashboard](dashboard.png) |
 
 | Students | Rooms |
 |---|---|
-| ![Students](screenshots/students.png) | ![Rooms](screenshots/rooms.png) |
+| ![Students](students.png) | ![Rooms](rooms.png) |
 
 | Allocations | Fees |
 |---|---|
-| ![Allocations](screenshots/alloc.png) | ![Fees](screenshots/fees.png) |
+| ![Allocations](alloc.png) | ![Fees](fees.png) |
 
 | Mess Schedule |
 |---|
-| ![Mess Schedule](screenshots/mess.png) |
+| ![Mess Schedule](mess.png) |
 
 ## Technology
 
